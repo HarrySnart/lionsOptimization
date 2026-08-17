@@ -1,0 +1,21 @@
+                               Number of Six Nations Tournaments Featured In (of last 3)
+
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+tournaments    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+2                      3     50.00            3        50.00
+3                      3     50.00            6       100.00
+                               Number of Six Nations Tournaments Featured In (of last 3)
+
+                                  Mean Six Nations Stats Across Available Tournaments
+
+        player   MP             T
+Alun Wyn Jones    5  0.3333333333
+Finn Russell    4.5           2.5
+Jamie George    3.5           0.5
+Maro Itoje        5  0.3333333333
+Owen Farrell      5             2
+Tadhg Furlong   4.5             0
+

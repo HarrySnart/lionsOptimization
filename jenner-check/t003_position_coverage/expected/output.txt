@@ -1,0 +1,23 @@
+                        Position Cover — Number of Touring Players Able to Play Each Position
+
+ Position  Cover_Options
+Number_1               0
+Number_2               0
+Number_3               3
+Number_4               3
+Number_5               0
+Number_6               1
+Number_7               1
+Number_8               0
+Number_9               0
+Number_10              0
+Number_11              1
+Number_12              1
+Number_13              1
+Number_14              0
+Number_15              .
+
+                        Position Cover — Number of Touring Players Able to Play Each Position
+
+                        Position Cover — Number of Touring Players Able to Play Each Position
+

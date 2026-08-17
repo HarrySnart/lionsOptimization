@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_tournament_freq",
+  "source_file": "lionsSelection.sas",
+  "source_blob_sha": "7ac8a5a176eedcdcc0e051630940d9e57e41d1d8",
+  "source_commit": "f45f7ce04b7710b125e369effe364edb733cacd2",
+  "notes": "Six Nations tournament-count + averaging logic (lines 397-432): compress(player,'C2A0'x) strips the unbreakable-space artifact scraped web data carries, stacks 3 tournament years, PROC SQL COUNT(player) GROUP BY into PROC FREQ shows how many of the touring squad's regulars appear in all 3 seasons, then PROC SQL MEAN(...) GROUP BY averages their stats across whichever seasons they have (per the author's own comment: 'only 7/36 don't feature in all 3... not an exact science just use mean'). Mock data: 6 real touring squad names across 3 mock tournament-year tables, including the same 'C2A0'x unbreakable-space cleanup on every row."
+}

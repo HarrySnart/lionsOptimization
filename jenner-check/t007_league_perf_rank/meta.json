@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_league_perf_rank",
+  "source_file": "lionsSelection.sas",
+  "source_blob_sha": "7ac8a5a176eedcdcc0e051630940d9e57e41d1d8",
+  "source_commit": "f45f7ce04b7710b125e369effe364edb733cacd2",
+  "notes": "Premiership league_perf composite score (lines 239-330): PROC RANK (descending, ties=dense) on 7 leaderboard stats, then a DATA step inverts each top-10 rank to 1/rank and sums the seven inverse ranks into one league_perf figure per player. Mock data: 6 rows shaped like a Premiership leaderboard export (each player populated on a handful of the 7 stat columns, missing elsewhere, matching how the real leaderboard-scrape data is naturally sparse)."
+}

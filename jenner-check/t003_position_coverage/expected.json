@@ -1,0 +1,17 @@
+{
+    "_captured_at": "2026-08-17T17:15:00Z",
+    "_captured_run_id": "r_c97df75109044438929fe35130eec6fb",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: Option OBS changed to 100.",
+        "NOTE: Wrote playeroptions (6 rows, 16 columns).",
+        "NOTE: Wrote test (6 rows, 17 columns).",
+        "NOTE: PROC TRANSPOSE data=test",
+        "NOTE: Created 15 rows.",
+        "NOTE: Wrote pos_available (15 rows, 2 columns).",
+        "NOTE: PROC PRINT completed: 15 observations printed, 2 variables"
+    ],
+    "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+    "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

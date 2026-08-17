@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_weight_variables",
+  "source_file": "macros/weightVariables.sas",
+  "source_blob_sha": "b479d61d061481091c4e394c4a5292e3d645f145",
+  "source_commit": "f45f7ce04b7710b125e369effe364edb733cacd2",
+  "notes": "Direct caller for %weightVariables, copied unmodified. The macro is %include'd by lionsSelection.sas but not called in the version currently in the repo (its own comment: 'Unused but useful if you want to weight performance over time'). Mock data: two players' worth of the same 28 Six Nations stat columns (MP..RC) the macro's ARRAY statement references, weighted by 0.5."
+}

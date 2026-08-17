@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_position_coverage",
+  "source_file": "lionsSelection.sas",
+  "source_blob_sha": "7ac8a5a176eedcdcc0e051630940d9e57e41d1d8",
+  "source_commit": "f45f7ce04b7710b125e369effe364edb733cacd2",
+  "notes": "Position-coverage derivation (lines 74-88): scan() splits the composite 'Player (Nation)' string, PROC TRANSPOSE reshapes the wide Number_1..Number_15 binary matrix to one row per position, then sums per-position coverage for the 'Selections by Position Cover' PROC SGPLOT. Mock data: 6 real touring-squad player names with the exact Player/Number_1..Number_15 column shape from data/playerOptionsMatrix.xlsx's shared-strings layout. Added explicit variable LABELs on the mock data (the real pipeline's labels come from the xlsx libname engine carrying through Excel headers) so PROC TRANSPOSE emits _LABEL_, matching the original script's drop=_LABEL_."
+}
