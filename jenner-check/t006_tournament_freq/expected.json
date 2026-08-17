@@ -1,0 +1,16 @@
+{
+    "_captured_at": "2026-08-17T17:20:00Z",
+    "_captured_run_id": "r_f2d76b0322b64e3e865c57f328d78d40",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: Option OBS changed to 100.",
+        "NOTE: Wrote stats_all (15 rows, 3 columns).",
+        "NOTE: Table playerTournaments created.",
+        "NOTE: PROC FREQ",
+        "NOTE: Table sixn_stats created.",
+        "NOTE: PROC PRINT completed: 6 observations printed, 3 variables"
+    ],
+    "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+    "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

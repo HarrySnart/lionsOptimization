@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA sixn_stats_2020
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote sixn_stats_2020 (2 rows, 29 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sixn_stats_2020_weighted
+
+
+NOTE: Read 2 rows from sixn_stats_2020.
+NOTE: Wrote sixn_stats_2020_weighted (2 rows, 29 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=sixn_stats_2020_weighted
+
+NOTE: PROC PRINT completed: 2 observations printed, 29 variables

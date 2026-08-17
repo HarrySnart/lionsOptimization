@@ -1,0 +1,10 @@
+                                     Premiership League Performance Composite Score
+
+      player   league_perf
+Maro Itoje             2.5
+Sam Simmonds  2.3333333333
+Elliot Daly              2
+Chris Harris             2
+Owen Farrell  1.3333333333
+Jamie George             1
+
